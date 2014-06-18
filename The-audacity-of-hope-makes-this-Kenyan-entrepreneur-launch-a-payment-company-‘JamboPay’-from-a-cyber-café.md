@@ -1,0 +1,3 @@
+[JamboPay Payment gateway](http://yourstory.com/2014/06/jambopay/)
+
+On the same line, the Founder of JamboPay, Dason Muchemi, remarks about his dressing up and showing up. “It was six months of maintaining the discipline of going to an office in a cyber café every day at 8:00 am. I don’t think we would have survived through that first year without discipline. It did not matter whether or not we made any deals; I still dressed up and went to work.” ... read more on yourstory.com
