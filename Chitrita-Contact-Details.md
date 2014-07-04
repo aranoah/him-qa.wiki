@@ -649,4 +649,22 @@
     C.V.Raman nagar ,
     Bangalore 560093
     9535232314
+133.Subhasini 
+    Aristogene biosciences pvt ltd, 
+    A(67)A First cross,
+    Rajaji Nagar industrial estate.  
+    Bangalore 560044.
+    Mob:-9880756987
+134.leena kalsi
+    Add-S-18/8   
+    dlf phase-3.
+135.Banani sahu
+    C/o baljeet lohia
+    A 300,2nd floor
+    Jagram oil depot
+    Ghitorni
+    MG Road
+    110030
+    9818820167
+
     
