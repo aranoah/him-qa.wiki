@@ -658,6 +658,7 @@
 134.leena kalsi
     Add-S-18/8   
     dlf phase-3.
+    9810939623
 135.Banani sahu
     C/o baljeet lohia
     A 300,2nd floor
@@ -666,5 +667,12 @@
     MG Road
     110030
     9818820167
+136.Jaswanthi 
+    Flatno.201, 
+    plotno.106, 
+    sudha saroja residency,
+    sripuram colony, malakpet,
+    Hyderabad 500036
+    9502327644
 
     
