@@ -674,5 +674,16 @@
     sripuram colony, malakpet,
     Hyderabad 500036
     9502327644
+137.R.isha vinodh
+    E2EF,CDS:Regal palm gardens,
+    383,velachery-Tambaram Road,
+    chennai-600042
+    Phone no-9080552366
+138. Shuchi 
+     #23, Sai Dhanwantri, 
+     5th main, 15th cross, 
+     srinidhi layout, kothnur road, 
+     Bangalore - 560062
+     9739777747
 
     
