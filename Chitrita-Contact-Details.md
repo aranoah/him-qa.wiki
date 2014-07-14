@@ -685,5 +685,11 @@
      srinidhi layout, kothnur road, 
      Bangalore - 560062
      9739777747
+139. Palak
+     P-70 avasvikas,
+     Rudrapur (263153)
+     Udham singh nagar
+     8057770000
+
 
     
