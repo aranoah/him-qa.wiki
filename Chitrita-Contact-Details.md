@@ -710,6 +710,23 @@
     Flat No EF,Block No 15/A Sri Lakshmi Mahal
     Nethaji Nagar,3rd Street,Jafferkhanpet
     Chennai,Tamil Nadu,India-600083
-
+144.Pavithra prasad
+    no 968 srinidhi 7th cross bsk 1st stage 
+    2nd block bangalore 560050 karnataka
+    +91 9916074814
+145.Moumita 
+    P3A-073, Princeton Estate,
+    DLF PH-V Gurgaon
+   +919953110297
+146.Farzana Shuaib
+    Gold Fashions
+    303, Kaveri Apts
+    65, Ramkrishnappa road
+    Cox Town
+    Banglore 560005
+147.Priyanka
+    C-28, A, sanjay enclave,
+    uttam nagar, new delhi-110059
+    +91 9654009709
 
     
