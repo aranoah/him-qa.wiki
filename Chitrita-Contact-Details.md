@@ -30,7 +30,7 @@
    Chitradurga 577501
    karnataka
    +91 9845662039
-8. S.GEETHA
+8. S.GEETHAF
    C/O MR .RAMANUJAM
    PLOT NO 8 .DOOR NO 4.
    KUMARAN STREET
@@ -786,7 +786,36 @@
     neeladri road 3rd cross 
     Electronic city phase 1
     Bangalore-560100
-    Mob:+91 92 15 757090
+    Mob:+91 9215757090
+159.Pooja diwedi 
+    W 1 b 16 Wellington estate 
+    DLF phase five
+    +91 8826614411
+160.Themzori nagarajan 
+    Flat no. 2, F-1 first floor,
+    Balaji nagar,3rd street, 
+    Bala homes, Iyyenchery, 
+    Urapakkam,Chennai 603210
+   +919788936683
+161.Mansi 
+   701'A' kalinga bldg, 
+   Nirmal nagar, 
+   Mulund Goregaon Link Road, 
+   Mulund west
+   Near d - mart 
+   Mumbai, 
+   Maharashtra
+   +91 9820087078
+162.Disha kochar 
+    16/5, 6 goodwill enclave. 
+    Lane 9a  kalyani nagar, yerwada,  pune 14
+    Disha kochhar 9881259995
+163.Santosh agrawal
+    Plot no 14..behind ware house.
+    East wardheman nagar
+    Nagpur-440008
+    Maharastra
+    Ph no...09423686895
 
 
     
