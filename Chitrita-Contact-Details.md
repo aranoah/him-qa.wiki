@@ -229,7 +229,7 @@
    no.4/28, cenetoph first street, 
    teynampet, chennai - 600018.
    Tamilnadu.  ph: 9840021188.
-50.Nikita agencies,
+50.Nikita shenoy ,
    Balaji krupa, 
    ground floor, plot no 7/c, sector 4 ,
    sanpada east, navi Mumbai, 
