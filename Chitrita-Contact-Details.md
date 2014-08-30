@@ -480,8 +480,9 @@
    takabatake,
    kofu,yamanashi ,
    japan 4000042
-99.Mrs. SUJITHA MANOJ UDAYAM THODUPUZHA
-   P.O. IDUKKI DISTRICT 
+99.Mrs. SUJITHA MANOJ 
+   Neelambari,Thodupuzha P.O
+   Idukki District
    KERALA STATE PIN- 685584 
    LAND NO. 04862 200992 
    MOBILE- 9446924899
@@ -592,7 +593,7 @@
     Cl.charisma: C-42 
     friends colony east
     Mob:- 9818050442,9810475008
-121.khusboo Aparna
+121.khusboo Mangla
     Aditya mangla , house no 7
     Near pwd rest house, civil line, gurgaon
     Mob.No +91 9999030303
