@@ -973,5 +973,18 @@
     gurgaon Haryana, 
     next to ninex mall.pin 122002
     +91 9711737681
+197.Naresh Kumar Agarwal
+    82 Bidhan Nagar Road, 
+    Natural View Complex,
+    Flat 8-B,
+    Kolkata - 700067
+    Ph No. +91 9062634733
+    Sender Name: Aditi Kapoor
+198.Heena j 
+    No,192 Govindarajan 
+    str thiruvallur Ngr ,
+    Mugalivakkam, 
+    Chennai 600 125
+    +91 7871559959
 
     
