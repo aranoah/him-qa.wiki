@@ -378,11 +378,10 @@
    OPP,JAIN NAGAR ,
    JAGADHARI DISTT YAMUNANAGAR HARYANA 
    135001 8295148408
-80.Moumita 
-   a-140,Ground floor,
-   M2K Aura ,Sector 47,
-   Mayfield gardens,
-   opp hilton garden inn gurgaon
+80.Moumita Bhaumik
+   P3A-073,Princeton Estate
+   DLF PH-5 Gurgaon
+   9953110297
 81.Anubhuti rediscover clinic 
    2nd floor union point, 
    above ing vyasa bank,
