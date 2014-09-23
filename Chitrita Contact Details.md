@@ -836,8 +836,8 @@
     g d goenka la petite school
     NS 7, Malibu drive, malibu town
     Sec 47
-169.Hema malini Bajaj
-    Capital Ltd no 90 
+169.Hema malini 
+    Bajaj Capital Ltd no 90 
     wellington plaza chennai-2
     9940107662
 170.Priety Grevillea 
