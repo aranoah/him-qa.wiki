@@ -1026,4 +1026,14 @@
     Ramanthapur Hyderabad
     500013
     Mob:-9581100083
+206.Dilip Khetan
+    39 Jeliapara lane 
+    above kamla laundry
+    Salkia Howrah 6 1st floor
+    Mob. - +91 9836960841
+207.Bhavna Sethi
+    #39 401 Block d,
+    Bansal plaza 
+    Station road, ranchi 834001
+    Mob. - +91  9031761410
     
