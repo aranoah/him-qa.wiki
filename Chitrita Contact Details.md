@@ -778,11 +778,9 @@
     411 city cooperative society,
     Sector - 55 ,gurgaon
 157.Saurbhi anand pandey 
-    Ranjna Bakshi
-    Flat no c -211
-    Gh -2 MDC-sect 5 
-    Panchkular134109
-    Mob:9643841500/9316530001
+    20/3D, Rail Vihar, Sec-56,   
+    Gurgaon 122011
+    Mob:9643841500
 158.Preeti garg 
     102 first floor, 
     aashtitha site no. 196 
@@ -1036,4 +1034,10 @@
     Bansal plaza 
     Station road, ranchi 834001
     Mob. - +91  9031761410
+208.Ranjna Bakshi
+    Flat no c -211 Gh -2
+    MDC-sect 5 Panchkula 134109
+    Mob:+91 93 16 530001
+
+
     
