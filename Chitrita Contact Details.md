@@ -901,10 +901,9 @@
     sector 52 , gurgaon
     +91 96 50 923932
 183.GVN Malleeswari
-    Flat#S2,III Floor,
-    Krishneel Nest Apartments,
-    #15/A, Gopal Reddy Layout,
-    Dodda Banaswadi,
+    Flat#521,Sector D,
+    Jala Vayu Vihar
+    Kammanahalli
     Bangalore-560043.
     Ph: 9686492328.
 184.Uma maheswari,
