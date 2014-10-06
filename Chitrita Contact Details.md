@@ -289,7 +289,7 @@
    C- 748 new friends colony ground floor 
    new delhi 110065
    Shikha malhotra # 9818272052
-62."Priyanka Rajani
+62."Priyanka Arora Rajni
    Principal
    Vidyanidhi school and science college
    Vidyanidhi marg
@@ -1077,6 +1077,18 @@
     House No:-617 Tower 5 Hewo Towers 1
     Plot no 42 Sector 56 Gurgaon
     Mob. - +91  9899544140
+218.Anjali balana
+    2752 , Second Floor
+    Sector 46 , Gurgaon
+    Mob: +91 9958953790
+219.Kavita Vig
+    J 501 Freedom  Park life
+    Sector 57 Gurgaon
+    Mob: +91 8802010501
+220.Dev Jain
+    C/o M.K Tapes. 17 Krishna iyer Street
+    Near Kasi Chetty Street Sowcarpet. Chennai. 600079
+    Mob No- +91 8754530749
 
 
     
