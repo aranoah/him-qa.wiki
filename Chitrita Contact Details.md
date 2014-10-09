@@ -1107,4 +1107,12 @@
     641 , Sector - 3 
     R.K. Puram, Near Sector - 3 Market
     New Delhi -110022
+225.Harpreet Kaur
+    63 -D BRS Nagar
+    Ludhiyana 141001
+    Mob No:-9872000221
+226.Priyanka Rohtak
+    Rashmi Bansal
+    Bansal Cottage 887/23, DLF Colony,
+    Rohtak- 124001 Haryana
     
