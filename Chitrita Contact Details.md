@@ -246,9 +246,10 @@
    A-53, DLF TRINITY TOWERS DLF CITY PHASE 5, 
    GURGAON 122002 HARYANA
    9971171497
-54.Dimpi Thukral T2 / 201
+54.Dimpi Thukral 
+   201-t2
    Ansal Valley view estate
-   Gwal Pahari
+   Gawal Pahari
    Gurgaon Faridabad Road
    Gurgaon
    9810080945
