@@ -908,8 +908,8 @@
     Bangalore-560043.
     Ph: 9686492328.
 184.Uma maheswari,
-    21/1 c.p.m street ,
-    chennai ,600002, india
+    21/1 c.p.m street ,Pudupet
+    chennai ,600001, india
     +91 9840323344
 185.Kanika jaggi
     #361 m.s.enclave.. 
