@@ -77,7 +77,8 @@
    Jammu.( j &k)
    Pin 180001
    8716868196
-17.Preeti s designer house
+17.Preeti Dangre 
+   designer house
    Row house no 54
    Konark pooram
    Kondhwa pune 411048
