@@ -247,7 +247,7 @@
    A-53, DLF TRINITY TOWERS DLF CITY PHASE 5, 
    GURGAON 122002 HARYANA
    9971171497
-54.Dimpi Thukral 
+54.Dimpi Thukral (bedi)
    201-t2
    Ansal Valley view estate
    Gawal Pahari
@@ -1154,3 +1154,9 @@
     14th Floor. Concord Manhattans Apt. opp
     Wipro Gate no 16 Electronic City Banglore 560100
     Mob:- 9619845711
+234.Mamta Makkar 
+    M -253 , First Floor,
+    Guruharikishan Nagar,
+    Paschim vihar, New Delhi-110087
+    Mob:-9711664545
+
