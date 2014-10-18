@@ -59,7 +59,7 @@
    A-53, DLF Trinity Tower, 
    DLF phase 5, near Paras hospital , 
    Gurgaon Haryana 122002
-14.Shalini Shalini Rathi, 
+14.Shalini  Rathi, 
    b-505, ananda apartments,
    Sector 48, Noida
 15.Noori Aman 
@@ -1208,5 +1208,10 @@
    awho,Sector-49  
    Sohna Road 
    Gurgaon-122001 haryana 
-245.
+245.Sanjeev Gomes
+    B-8 , Anita Apts, N-Dutta Marg,
+    4-Bangalos, Andheri-West
+    Mumbai - 400053.
+    Landmark:above cindrella beauty Palour
+    Mob No- +91 9892530015
 
