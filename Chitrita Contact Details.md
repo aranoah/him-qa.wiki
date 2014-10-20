@@ -1214,4 +1214,12 @@
     Mumbai - 400053.
     Landmark:above cindrella beauty Palour
     Mob No- +91 9892530015
-
+246.NIIT Technologies Ltd
+    Plot No. 5 , EFGH,  
+    Corporate Heights,Tapsya
+    Building, Sector 126, Noida 201301
+247.Ruchi 
+   N 203 , AWHO Society ,
+   Sispal Vihar
+   Sector -49 Sohna Road, Gurgaon
+   Mob- +91 9958833770
