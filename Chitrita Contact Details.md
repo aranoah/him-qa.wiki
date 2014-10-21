@@ -1223,3 +1223,15 @@
    Sispal Vihar
    Sector -49 Sohna Road, Gurgaon
    Mob- +91 9958833770
+248.Sonia 
+    D-11/3 Ground Floor, 
+    DLF  Exclusive Floors
+    DLF Phase 5 Near Wellington 
+    estate Apartments Gurgaon
+     Mob No- +91 8130705353
+249.Palak                                                                                                       
+    33b , New Model Town
+    Ferozpur City Punjab
+    Pin Code 152002
+    Mobile:-08054825887
+
