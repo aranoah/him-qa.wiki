@@ -1234,4 +1234,11 @@
     Ferozpur City Punjab
     Pin Code 152002
     Mobile:-08054825887
-
+250.Kanika Shivpuri
+    C/2  Sahayog,4-bungalows,
+    Ratan -Nagar
+    Andheri (W) Mumbai 400053
+251.Farzana Shuaib
+    303, Kaveri Apartments, 
+   No: 65, Ramakrishnappa Road,
+   Cox Town, Bangalore - 560005
