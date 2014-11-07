@@ -1269,3 +1269,14 @@
     Nirvana Country, South City 2
     Gurgaon.
     9873553194  
+257.Mrs Ranjana 
+    Elite Grandeur Apartments 
+    Flat No. 002 No. 720/15/1,14th Cross
+    2nd block 80 feet road btm 4th stage
+    dearachikkanahalli banglore 560076
+    9886520155
+258.Supreet Sampath
+    Qtr No:-47/3
+    Pine Walk Enclave
+    Shillong Cantt,Shillong
+    Meghalaya.Pin Code:-793001
