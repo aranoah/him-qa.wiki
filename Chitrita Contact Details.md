@@ -1311,3 +1311,7 @@
     304, Rijim Classic Opposite Chamundi APTS
     Malbhat Margao Goa 403601
     Mob No:- +91 9930001520
+266.Lalita Jain 
+    569 A, Mahalaxmi Nagar , Indore
+    M.P 452010
+    Mob No:- +91 9930001520
