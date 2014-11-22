@@ -1315,3 +1315,10 @@
     569 A, Mahalaxmi Nagar , Indore
     M.P 452010
     Mob No:- +91 9930001520
+277.Mohita Kumawat. 
+    C/O Vaibhav  Kumawat
+    Near bharat College . Mohan Tulsi Vihar.
+    Phase 1. flat no. 3k 602
+    Hendrapada.Badlapur 
+    west.Dist- Thane Maharastra
+    Mob No:- +91  9665359978
