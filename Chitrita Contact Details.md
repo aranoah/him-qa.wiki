@@ -1349,4 +1349,10 @@
 282.Poonam Nahata
     Opp Karnatka Bank.C/O Origin infomedia Pvt ltd. 1st Floor Chabbra
     building uditnagar Kachery road ,Rourkela 769012 Orissa
-    Mob:- 09861306741                 
+    Mob:- 09861306741   
+283.Chanchal Agarwal 
+    R/O: 4-1-616\1\D,
+    Bansi Vatika, 4th Floor  
+    Troop Baazar Hyderabad, 
+    Telangana 500095 India  
+    Mob No:- +91 8523077777          
