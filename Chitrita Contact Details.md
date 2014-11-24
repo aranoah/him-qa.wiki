@@ -1328,3 +1328,19 @@
     Near Hanumanth Nagar
     Police Station,Banglore -560050
     Mob:- +91 9535043549
+279.To,                                                                                                                
+Manisha Khaturia
+Mayflower West mount apartment
+6-B ,Thadagam Road Near GCT Collage
+Coimbatore 641013
+Mob No:- 09894237551
+From:- Noori Aman
+280.To,                                                                                                      
+Sonal
+201 Nandi Apartments
+Thirumurthy Layout Thadagam
+Road,R.S Puram,Coimbatore
+641002
+Mob:-09843091943
+From:- Rupal
+
