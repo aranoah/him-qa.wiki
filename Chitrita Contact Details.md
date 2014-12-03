@@ -1365,6 +1365,16 @@
     CL1-103, Bramha Sun City
     Vadgaonsheri,Pune-411014
     Mob:-09623447274
+286.A. Sayed
+    Kadhar  bava 12 -a 
+    Nehru Street, alangudi,
+    pudukkottai Dist, 
+    Pin Code- 622301
+287.Sadiyan Memon
+   1803 18 Floor wing b bulian 
+   alps ivory towers, Bhakti Park
+   Near I-max theater,Wadala Mumbai 400037
+   Mob :- 08976744985
 
 
         
