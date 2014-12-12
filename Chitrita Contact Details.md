@@ -1417,7 +1417,9 @@
     D/no 70.2.135/7 Stadium road 
     beside Shree Gas  Agencies
     Ramanaish peta kakinada
-298.
+298.Basil
+    Sector - 1D/284 Raurkela - 14
+    P.O Shakti Nagar
 
 
         
