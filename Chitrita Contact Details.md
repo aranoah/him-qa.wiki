@@ -1036,7 +1036,7 @@
     Bansal plaza 
     Station road, ranchi 834001
     Mob. - +91  9031761410
-208.Ranjna Bakshi
+208.Ranjana Bakshi
     Flat no c -211 Gh -2
     MDC-sect 5 Panchkula 134109
     Mob:+91 93 16 530001
@@ -1420,6 +1420,14 @@
 298.Basil
     Sector - 1D/284 Raurkela - 14
     P.O Shakti Nagar
+299.Suba hari /V.Sivanesan,
+    3/393 ,2nd Street,Balaji Nagar
+    extension,Vandalur,chennai 600048
+    9962137710/9444456147
+300.Prema Manoharan
+    No.19/8,Thirunagar,
+    Villivakkam,
+    Chennai-49
 
 
         
