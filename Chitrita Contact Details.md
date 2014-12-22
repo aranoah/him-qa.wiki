@@ -1467,4 +1467,14 @@
     Mulund West ,Mumbai 400080  
     Landmark is opp jain temple and near bus depot
     Mob No:- +91 9821233540
-309.    
+309.Freda Raja
+    41/2 sri nilayam Banglow Street
+    Kannankuruchi Salem - 8
+    Mob No:- +91 9952662383
+310.N. Padma Sree
+    Dr. No: 70-7-68/10, Thoda subbarao nagar 1st Street,back side of
+    Stadium grounds Kakinada 533005
+311.Shelkha Jain 
+    C-204,Spanish Gardens,R.G.Baruah road
+    Opposite Assam National Zoo, Guwathi 781005
+    9711724064
