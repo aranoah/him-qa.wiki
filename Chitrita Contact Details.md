@@ -55,7 +55,7 @@
    705, tower 6 , 
    malibu town, sohna road, 
    gurgaon. 122001 96 50 004583
-13.Monika Khurana 
+13.Monika Khurana /rastogi
    A-53, DLF Trinity Tower, 
    DLF phase 5, near Paras hospital , 
    Gurgaon Haryana 122002
@@ -1478,3 +1478,13 @@
     C-204,Spanish Gardens,R.G.Baruah road
     Opposite Assam National Zoo, Guwathi 781005
     9711724064
+312.Taqi Akbar
+    253/1, Akbar Business Point,
+    Shahenshah Plaza Basement
+    Nadan Mahal road,Nakhas Crosing,
+    Lucknow- 226004
+    Mob No:- +91 9839605423
+313.Nikitha Pahuja
+    305 Krishna apartment Club road
+    Hubli-580029
+    7676551234
