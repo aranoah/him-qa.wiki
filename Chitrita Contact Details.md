@@ -55,7 +55,7 @@
    705, tower 6 , 
    malibu town, sohna road, 
    gurgaon. 122001 96 50 004583
-13.Monika Khurana /rastogi
+13.Monika Khurana 
    A-53, DLF Trinity Tower, 
    DLF phase 5, near Paras hospital , 
    Gurgaon Haryana 122002
@@ -1488,3 +1488,6 @@
     305 Krishna apartment Club road
     Hubli-580029
     7676551234
+314.Kulbeer Singh
+    S/o inder Singh Jora Pathak road Opp Shakti Mandir
+    Behind arun bhandari house Dhanbad, Jharkhand
