@@ -1452,7 +1452,7 @@
     Tower Phase-2
     DLF Cybercity Sector-25,Gurgaon 122002
     Mob No:- 9811600781  
-306.Surekha 
+306.Sulekha 
     Shri Gajanan Enter Enterprises B 8,
     1st Floor,Eureka Blue Star Complex,
     Neeligin Road, NCM,Hubli-580029 
@@ -1533,3 +1533,7 @@
     heights Golden Green Park
     Near Fountain Bisalpur road Bareilly Pin 243001
     Mob No:- +91 9012230001
+325.Ruchi Agarwal (Bansal Traders)
+    30\3 akkihonda Near Ganesh Temple
+    Hubli 580028
+    Mob No:- +91 9448248222
