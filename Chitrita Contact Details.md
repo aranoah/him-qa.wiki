@@ -1452,7 +1452,7 @@
     Tower Phase-2
     DLF Cybercity Sector-25,Gurgaon 122002
     Mob No:- 9811600781  
-306.Sulekha 
+306.Sulekha/surekha 
     Shri Gajanan Enter Enterprises B 8,
     1st Floor,Eureka Blue Star Complex,
     Neeligin Road, NCM,Hubli-580029 
@@ -1537,3 +1537,6 @@
     30\3 akkihonda Near Ganesh Temple
     Hubli 580028
     Mob No:- +91 9448248222
+326.Isha Dayal 
+    C2/501 ,Green home
+    CGHS Itd,GH-4 ,Sector -52
