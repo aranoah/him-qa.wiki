@@ -1540,3 +1540,7 @@
 326.Isha Dayal 
     C2/501 ,Green home
     CGHS Itd,GH-4 ,Sector -52
+327.shilpa
+    927,1st floor
+    Sector 14,Faridabad
+    Mob N0:-9811836566
