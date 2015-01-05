@@ -1346,7 +1346,7 @@
      41-b Hanuman Road CP New Delhi-110001
      Near Bangla Sahib Gurudwara N behind hanuman Mandir
      Mob No:- +91 9818268140
-282.Poonam Nahata
+282.Poonam Mahata
     Opp Karnatka Bank.C/O Origin infomedia Pvt ltd. 1st Floor Chabbra
     building uditnagar Kachery road ,Rourkela 769012 Orissa
     Mob:- 09861306741   
@@ -1544,3 +1544,14 @@
     927,1st floor
     Sector 14,Faridabad
     Mob N0:-9811836566
+328.Deepika Chhabra
+    House No:-1484 Sector 15
+    Part 2 Gurgaon 122001
+    Mob No:- +91 8588858084
+329.Gomti NIIT Technologies
+    Plot No 5,EFGH Corporate Heights,tapasya Building
+    Sector 126 Noida 201301
+    Mobile:- 9990045769
+330.Sankarni A. Monikandan
+    S/o Arumaithangam 69A (new no.83),park road,East
+    Ramanputhoor,Nagercoil.629002 Kanyakumari Dist Tamilnadu
