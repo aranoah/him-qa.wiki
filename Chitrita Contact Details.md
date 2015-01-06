@@ -1559,3 +1559,24 @@
     Archies Gallery Nera pnb Bank
     Model Town D park Rohtak 124001
     Mob No:- 9255413052
+332.Kuldeep Bishnoi
+    Priyanka Bishnoi
+    S/O Raja Ram Bishnoi ward no. 11 new near Bishnoi Mandir
+    Surat garh disit shred ganga nagar pin code 335804
+    Mob No:- 09414426221
+333.Ashok Kumar Bhatia
+    Najibabad Road janki nagar ke saamne wali gali 
+    kotdwara 246149 uttrakhand
+    Mob No:-9837832150
+334.Rashida Kayamkhani                                                       
+    Shakti Plaza Ramgalli Shakti Plaza Ramgalli
+    B-6 Second Floor Baramati
+    Dis Pune-413102
+    Mob No:- 08554080055
+335.Swapna Savanur                                                     
+    866/8a,Gopal Lakshmi Niwas
+    Beside diwakar orthopaedic hospital
+    Hemantnagar road,Keshawpur
+    Hubli-580023
+    Mob No:-7829079090
+
