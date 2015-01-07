@@ -697,7 +697,7 @@
      Rudrapur (263153)
      Udham singh nagar
      8057770000
-140.Jaspal jaggi 
+140.Jaspal jaggi/kanika jaggi
     2099a/2..gali no 15..
     Prem nagar 
     Patel nagar.. 
