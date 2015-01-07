@@ -1579,4 +1579,14 @@
     Hemantnagar road,Keshawpur
     Hubli-580023
     Mob No:-7829079090
+336.Prof. Shobha B.Kyatanavar                                      
+    KLES’s college of business Administration,
+    Near M.R.Sakhare EM School, BVB Campus,
+    Vidyanagar,Hubli- 580031
+    Mob :-9449832411
+337.Leena Chopra
+    m-318 guruharkrishan nagar paschim
+    vihar new delhi 110087
+    mob no:-9873804712
+
 
