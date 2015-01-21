@@ -1657,5 +1657,6 @@
     No 17 Kshema 5th cross Saraswatipuram
     Ulsoor Banglore 560008
     Mob :- 9449069319
-
-
+254.Mrs. Jaswant Kaur
+    House No 76 ,7th floor savana heights Golden
+    Green Park Near fountain Bilaspur road Bareilly 243001
