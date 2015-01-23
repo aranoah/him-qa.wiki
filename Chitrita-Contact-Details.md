@@ -1660,3 +1660,10 @@
 254.Mrs. Jaswant Kaur
     House No 76 ,7th floor savana heights Golden
     Green Park Near fountain Bilaspur road Bareilly 243001
+255.Mandeep Singh
+    2542 -Dharampura, St.No.-2  Nr.Jaura-fatak
+    Amritsar ,Panjab-143001
+256.Namarta Sangha                                               
+8/9 Priyadarshani parisar (west) bhilai
+Chhattisgarh
+Mobile No:-9754644081
