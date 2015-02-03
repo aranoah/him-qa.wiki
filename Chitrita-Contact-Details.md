@@ -1657,13 +1657,30 @@
     No 17 Kshema 5th cross Saraswatipuram
     Ulsoor Banglore 560008
     Mob :- 9449069319
-254.Mrs. Jaswant Kaur
+354.Mrs. Jaswant Kaur
     House No 76 ,7th floor savana heights Golden
     Green Park Near fountain Bilaspur road Bareilly 243001
-255.Mandeep Singh
+355.Mandeep Singh
     2542 -Dharampura, St.No.-2  Nr.Jaura-fatak
     Amritsar ,Panjab-143001
-256.Namarta Sangha                                               
-8/9 Priyadarshani parisar (west) bhilai
-Chhattisgarh
-Mobile No:-9754644081
+356.Namarta Sangha                                               
+    8/9 Priyadarshani parisar (west) bhilai
+    Chhattisgarh
+    Mobile No:-9754644081
+357.Mallika Bnasal
+    C4 504 Gayatri Apartment,plot 27 Sector 10
+    Dwarka New Delhi 110075
+    Mob No-  +91 9313941171
+358.Mr. Nitin Kapoor
+    C/O-Kapoor Battrrie C16 nai basti 
+    Sungarhi thane ke pichee
+    Gaudaan hospital ke samne wali gali Pilibhit (U.P)
+    Mob No:- 9927757334
+359.Parineeta Agarwal
+    C- 43 Sector 49, Gate No-8, Near 
+    Mahamidha Bank Noida 201301
+360.Dr. Harpreet Kaur
+    Plot no. 537/538
+    Bays baba math lane
+    unit 9 Bhuneshwar 751022
+    9777423413
