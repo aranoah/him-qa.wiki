@@ -615,7 +615,7 @@
     House no 192,Sec 6
     Near community centre
     Gurgaon 122001
-125.Komal 
+125.Komal Gogia
     Hig29 2nd floor 
     puda complex sec 48c 
     chandigarh
@@ -1102,7 +1102,7 @@
     1529 Bansal Niwas Jankipuram Civil lines jhansi UP
     Opp SSP bungalow and near jmk motors
     Mob No- +91 8953955889
-223.Deepa
+223.Deepa bhuta
     752 Ground Floor, 
     Baghwan apartments ,Sector 28
     Rohini, New Delhi -85
@@ -1695,3 +1695,8 @@
 363.Mont Tiara/Swapana Soni
     401 nantoor Manglore
     Pin 575003
+364.Tammana 
+    Mr. Zuber Chauhan ,ZAS infotech, 
+    First Floor Bansidhar Complex 
+    S.t road,verawal -362265 Gujrat
+    Mob:- +91 9535043549
