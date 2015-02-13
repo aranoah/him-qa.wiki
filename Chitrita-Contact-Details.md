@@ -1102,7 +1102,7 @@
     1529 Bansal Niwas Jankipuram Civil lines jhansi UP
     Opp SSP bungalow and near jmk motors
     Mob No- +91 8953955889
-223.Deepa bhuta
+223.Deepa 
     752 Ground Floor, 
     Baghwan apartments ,Sector 28
     Rohini, New Delhi -85
@@ -1700,3 +1700,7 @@
     First Floor Bansidhar Complex 
     S.t road,verawal -362265 Gujrat
     Mob:- +91 9535043549
+365.Deepa Bhuta 
+    H 114,residency Greens
+    Sector 46 opposite cyber park next to the woods clubs
+366.
