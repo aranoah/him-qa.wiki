@@ -1735,3 +1735,11 @@
     C block 2nd floor opp ip mission School
     Raikhad chaar rasta Ahmedabad 380001
     Mob No-  9925093457
+374.To,                                                                                             From:-
+    Rtn Rajesh Paul                                                                     Mrs. Christilda Rajesh
+    Samsung Mobile Exclusive Showroom                                                   Mob No:-07708774518
+    18A/14 Palai Road Exten
+    Hong Kong Plaza
+    Tuticorin 628001
+    Mobile No:- 959770001
+    9585517376
