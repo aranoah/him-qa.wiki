@@ -1040,7 +1040,6 @@
 208.Ranjana Bakshi
     Flat no c -211 Gh -2
     MDC-sect 5 Panchkula 134109
-    Mob:+91 93 16 530001
 209.Harleen Kaur
     B-172 upper ground floor
     Near Jail road Fateh Nagar
