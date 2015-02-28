@@ -1385,9 +1385,9 @@
     #801-802, 8th floor, Welldone tech Park
     sohna Road, Gurgaon 122002
     Mob No:- +91   9650018142
-290.Archana/Shanti Priya
+290.CH Archana/Shanti Priya
     D/No 70.2.135/7 Stadium Road Beside
-    Shree Gas Agencies Ramanaiah Peta Kakinada
+    Shree Gas Agencies Ramanaiah Peta Kakinada 5330055
     Mob 
 291.Shweta vivek Sharma
     Ag-1 ,165-D ,Vikaspuri,
@@ -1781,3 +1781,7 @@
 382.Poonam roy
     1001 Sanman bldg veera deasi road
     Andheri west mumbai 400058
+383.Ashwini Miniyar
+    H.No.116,3rd croos,east of N.G.E.F Layout,
+    Near Swati Medical
+    Kasturinagar Banglore 560043
