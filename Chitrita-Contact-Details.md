@@ -1785,3 +1785,13 @@
     H.No.116,3rd croos,east of N.G.E.F Layout,
     Near Swati Medical
     Kasturinagar Banglore 560043
+384.Sita 
+    S S Sachcher C-338 First floor vivek vihar 
+    Phase 1 delhi 95
+    Mob:  +91 9643763008
+385.To,                                       from:-Mrs.Christilda Rajesh
+    Rtn Rajesh Paul                                 07708774518
+    Samsung Mobile exclusive Showroom
+    18A/14 Palai road extension 
+    Hongkong plaza Tuticorin 628001
+    Mob No:9597170001/9585517376
