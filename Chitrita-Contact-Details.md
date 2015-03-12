@@ -1863,5 +1863,10 @@
     Debi X Ray Clinic  L M Ghose Street                                                   
     Purulia- 723101
     Mob No:- +91 9474013868
+402.Samta ji
+    Sri yellappagouda B.Patil HNo 69,
+    Arihant Society (Near Jain Mandir)
+    Kusugal road,Keshwapur Hubli-580023
+    Mob no:- 09591084633
 
 
