@@ -1752,14 +1752,12 @@
     Vatica City Sector 49
     Sohna Road Gurgaon
     9999921577
-377.To,                                                                                    From:-
-    Poonam Bohra                                                              Name:-Rupal
+377.Poonam Bohra                                                            
     No.195 kotari Saddan building
     Near Indian Bank 1st Floor sukrawaarpet
     Coimbatore 641001
     Mob No:-04224356211/9677880116
-378.To,                                                                                               From:-
-    Sarita Singhal                                                                           Name:- Ritu
+378.Sarita Singhal                                                        
     No.23,4th cross behind 
     Rajarajeshwari School
     Ramkrishna nagar
