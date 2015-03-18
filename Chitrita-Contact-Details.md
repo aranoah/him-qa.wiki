@@ -1494,7 +1494,7 @@
 315.Mrs Teena Jain
     #69 ,Meena Sowkhya Regency 2nd floor, Flat #b2, GOvindapa Road
     Banglore 560004
-316.Anupama Saji(Ramla.k)
+316.Ramla.k
     W/o Dr.K.Hamja Kottayil House KPM General Hospital
     Edakkara Post Malappuram Dist Kerala 679331
     Mob No:-+91 9633414677/ 9447335364
@@ -1829,8 +1829,7 @@
 393.Dipika Kanwar 
     C42-a, First Floor.
     Ardee city Gurgaon 122002
-394.To,                                                                                        From:-
-    J.Kusuma Latha                                                                            Mis:- Vandana
+394.J.Kusuma Latha                                                                           
     Door No:8-377 Near Sai baba temple
     Ramanagaram challapalli mandal
     Krishna DT Andhra Pradesh
@@ -1872,10 +1871,9 @@
     C-4 Sabari estate apt.3rd main road 2nd cross St.AGS Colony
     Mugalivakkam,porur,Chennai-600125
     Mob no:- +91 98405172229
-404.To,                                                                                     From:-
-    Anand Gupta                                                                  Krishna Collection                                
-    Reseller:Sonu Arora                                                    Gurgaon
-    Shree Ramasheesh Puram                                        Mob:-08470010367
+404.Anand Gupta                                                                                              
+    Reseller:Sonu Arora                                                   
+    Shree Ramasheesh Puram                                      
     Joya Road Amroha 244221 UP
     Mob:-9219514711
 405.Anurag sarika agarwal
@@ -1888,5 +1886,15 @@
     Sohna Road Sector 48
     Gurgaon
     Mob No:-08470010367
+407.ANUPAMA SAJI,
+    THIRUVATHIRA,
+    SWADESABHIMANI NAGAR,
+    HOUSING COMPLEX,
+    NEYYATTINKARA(P.O)
+    NEYYATTINKARA.
+    THIRUVANANTHAPURAM (DISTRICT),
+    KERALA(STATE)
+    PIN:695121
+    PH:0471-2223195
+    MOB:8547857527
    
-
