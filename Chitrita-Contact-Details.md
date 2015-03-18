@@ -1873,13 +1873,20 @@
     Mugalivakkam,porur,Chennai-600125
     Mob no:- +91 98405172229
 404.To,                                                                                     From:-
-Anand Gupta                                                                  Krishna Collection                                
-Reseller:Sonu Arora                                                    Gurgaon
-Shree Ramasheesh Puram                                        Mob:-08470010367
-Joya Road Amroha 244221 UP
-Mob:-9219514711
+    Anand Gupta                                                                  Krishna Collection                                
+    Reseller:Sonu Arora                                                    Gurgaon
+    Shree Ramasheesh Puram                                        Mob:-08470010367
+    Joya Road Amroha 244221 UP
+    Mob:-9219514711
 405.Anurag sarika agarwal
     F-50 b,ghiya marg ,bani park
     jaipur 302016 rajsthan
     9351970104
+406.Tarun Gupta 
+    Parshavnat Greenville
+    T.4 Flat No 601
+    Sohna Road Sector 48
+    Gurgaon
+    Mob No:-08470010367
+   
 
