@@ -1603,7 +1603,7 @@
     B.Kyatanavar, Kles's College of business Administration
     Near M.R. Sakhare EM School BVB Campus Vidya nagar Hubli
     580031 Mobile No:- 9449832411
-342.Dr. Resham Dash
+342.Dr. Reshama Dash
     C/o Vaidya Bhagwan Dash A-71 Swasthya Vihar ,Vikas Marg
     Delhi-110092
     Mob:-   +91 8130920009
@@ -1907,5 +1907,34 @@
     D/43, Cozihom 251 Nargis dutt rd, Next to st Annes school
     Pali hill bandra west mumbai 50
     Mob No:- 9820109010
+411.SWARANJALI NAIK
+    AS 12 AQUAMARINA
+    NEAR COLVA POLICE STATION
+    VANELIM COLVA 
+    SALCETTE GOA
+    403708
+   +91 9930001520
+412.Prahalad premlata rana
+    B -9 triveni nagar near triveni shopping centre
+    Gopalpura byepass
+    Jaipur 
+    302018
+    Rajasthan
+413.P G Puranik
+    h no 12, prashanth colony, 
+    vidyanagar, hubli 580031, 
+    mb no 9900583740.
+414.Dr shama shareef
+    W/of Mr Neamath Advocate 
+    Opp  Chowdeshwari temple 
+    VP Extn 1st cross
+    Near Aishwarya fort 
+    Chitradurga 577501 
+    Karnataka
+415.Abhilasha
+    H 903, Sispal vihar, sector 49,
+    sohna Road gurgaon 122001
+    Mob No:- +91 96 50 018142
+
 
    
