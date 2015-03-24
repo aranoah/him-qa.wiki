@@ -1937,11 +1937,10 @@
     Mob No:- +91 96 50 018142
 416.Tanseem Keshkal 
     District- kondagoan 
-    Chattisgarh 
     keshkal ,masjid gali
-    Tasneem Memon 
-    7898144400
+    Tasneem Memon ,Chattisgarh 
     Pin code - 494331
+    7898144400
 417.R.isha vinodh                      E2Ef:cds,regal palm gardens,
     383-tambaram road,
     Velachery-600042
