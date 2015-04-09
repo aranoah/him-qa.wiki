@@ -166,11 +166,11 @@
    Sun city. Sector 54
    9811200161 
 37.Shalini israni
-   Ph no 9619304215
-   103 Brook field
-   Near Ashoka Accademy school,
+   103 Brookfield apartment opposite
+   Ashoka Accademy school,
    Old lokhandwala complex,
-   Andheri west,Mumbai 400053.
+   Mumbai 400058.
+   Ph no 9619304215
 38.Sonia Sahgal
    Microsoft - building 1
    Microsoft campus
@@ -1998,9 +1998,9 @@
     flat no 702, plot no 21, rd no 25, near sion rly station,sion w
     Mumbai 400022
     +91 99679 66578 
-429.Rimzhim
-    d_54 Southend Elite..
-    near vatika  city.. sohna road
+429.Rimjhim godika(zhilmil)
+    Tower 6 3b central park 2 
+    sohana rd
     Mob No:- 9871311882
 430.Mr. Hitesh                                                                     
     Agari Bhavan ,Society stop,P.O.Arnala
