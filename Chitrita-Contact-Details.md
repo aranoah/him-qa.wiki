@@ -2076,5 +2076,8 @@
     G T road batala district gurdaspur
     pin code batala city 143505 
     Mb no 09888589442
-448.
+448.Geetu arora 
+    45 Akash Ganga Appartment, 
+    Plot no 3, Sector 56, 
+    Gurgaon. Near HUDA market.
    
