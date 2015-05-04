@@ -1889,7 +1889,7 @@
     HOUSING COMPLEX,
     NEYYATTINKARA(P.O)
     NEYYATTINKARA.
-    THIRUVANANTHAPURAM (DISTRICT),
+    THIRUVANANTHAPURAM (DIST),
     KERALA(STATE)
     PIN:695121
     PH:0471-2223195
@@ -2131,5 +2131,8 @@
     Virar  west, Tal. Vasai, Dist. Palghar  401302
     9323228165
     9881636567
-458.
+458.Mira Oberoi,
+    oberoi building, m.g,
+    Gangtok Sikkim 737101 
+    PH :9434080808
    
