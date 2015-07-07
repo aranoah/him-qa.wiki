@@ -189,10 +189,9 @@
    South city 1 gurgaon
    9999156555
 41.Shaily Narayan 
-   M-303, Aditya Mega City
-   Vaibhav khand 5
-   Indirapuram
-   201014
+   GF-1 Tower 14
+   orange County
+   Indrapuram
    9910717837
 42.Monika saghavi 
    'A 153 Belvedere Park DLF phase 3 near RBS
