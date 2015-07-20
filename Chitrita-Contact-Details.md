@@ -1034,7 +1034,7 @@
     #39 401 Block d,
     Bansal plaza 
     Station road, ranchi 834001
-    Mob. - +91  9031761410
+    Mob. - +91 8292005394
 208.Ranjana Bakshi
     Flat no c -211 Gh -2
     MDC-sect 5 Panchkula 134109
