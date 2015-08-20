@@ -765,11 +765,7 @@
     rajinder nagar sahibabad 
     gzb 201010
     Mob:- +91 9811470544
-154.Jaswanthi 
-    Flatno.201, plotno.106,
-    sudha saroja residency,
-    sripuram colony, malakpet,
-    Hyderabad 500036 9502327644
+
 155.Santosh agrawal
     Plot no 14..behind ware house.
     East wardheman nagar
@@ -1065,12 +1061,11 @@
 214.Smita Mazumdar rajaram
     305 Doera Dhaula Kuan 2
     New Delhi 110010
-215.Jaswanthi
-    Flat No.204, 
-    gruha Shilpi veer residency
-    saleemnagar, malakpet,
-    Hyderabad, 
-    telangana.500036
+215.Jaswanthi Dr.P.Sreenivasa Rao, 
+    flat no.91, residential quarters, 
+    Narayana medical college and hospital, 
+    chinthareddy palem, Nellore.524003
+    9502327644
 216.Devshree Ojha
     RNA Broadway C-23 Flat Number 71
     Mira Road Near Jangid Circle Mumbai 401107
