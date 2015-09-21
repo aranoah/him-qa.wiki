@@ -1375,10 +1375,10 @@
     Near beni madho mandir
     Allahabad UP 211006
     Mob :- 08559926825
-289.Mayo Technology (Mrs: Abhilasha)
-    #801-802, 8th floor, Welldone tech Park
-    sohna Road, Gurgaon 122002
-    Mob No:- +91   9650018142
+289.Abhilasha
+     H 903; sispal vihar;
+     sohna road; gurgaon 122001 
+     Mob No:- +91   9650018142
 290.CH Archana/Shantil Priya
     D/No 70.2.135/7 Stadium Road Beside
     Shree Gas Agencies Ramanaiah Peta Kakinada 5330055
