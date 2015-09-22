@@ -2333,7 +2333,7 @@ Maharashtra
     Near Thakur Cinema Sector 2b 
     Thakur Village Kandivali east 
     Mumbai 400101
-498.Shipra Chowdhary
+498.Shipra Bhalla Chowdhary
     M57, 2nd floor,
     greater kailash-part 2
     New delhi -110048
