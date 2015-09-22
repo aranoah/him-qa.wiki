@@ -146,10 +146,8 @@
    Haryana
    9899994858
 33.Jyotsana pillai 
-   Vishnu Sai Residency , 
-   8-3-231 B/226 , 
-   Krishnanagar , 
-   Yusufguda ,
+   Vishnu Sai Residency 8-3-231 B/22
+   Krishnanagar Yusufguda 
    Hyderabad 7702261823
 34.Jaydeep prajapati    
    98 24 517140 
