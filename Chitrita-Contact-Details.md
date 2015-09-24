@@ -43,7 +43,7 @@
    Ram Krishna Mission colony Near VIP Bus Stand,
    Behind State Bank Of India  Guwahati Airport
    9854039031
-10.Rajita Sharma,
+10.Ranjita Sharma,
    AE-14 shalimar bagh Delhi
    110088..
   +91 9811210456
