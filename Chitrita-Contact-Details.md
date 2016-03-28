@@ -8,7 +8,6 @@
    SM LODGE, ROOM NO # 205
    THIPPU SAHIP STREET,
    MOUNT ROAD TRIPLICANE
-   CHENNAI-600005
    9791111761
 4. Ruchi aggarwal
    m-308 guru harkrishan nagar 
